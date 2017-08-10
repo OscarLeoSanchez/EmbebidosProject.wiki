@@ -24,7 +24,7 @@ Generador que entregue un voltaje inducido que se pueda amplificar y convertir a
 
 ![](http://2.bp.blogspot.com/-rpi2dNdEkxU/UMmZIa6vBiI/AAAAAAAAA1w/cUjZ4CmnUek/s1600/anemometro.jpg)
 
-https://cdn-shop.adafruit.com/1200x900/1085-03.jpg
+![](https://cdn-shop.adafruit.com/1200x900/1085-03.jpg)
 
 **5. Radiación solar** (GUVA-S12SD, ML8511, VEML6070, Si1145, UVM30A)
 
