@@ -4,6 +4,7 @@
 
 
 1.** Temperatura del aire (DHT11)**
+Sensor de protocolo ONE-WIRE
 
 ![](http://cdtechnologia.net/1131-thickbox_default/sensor-de-temperatura-y-humedad-dth11.jpg)
 
@@ -18,11 +19,12 @@ Para realizar la medición de este parámetro se usara una celda de carga y un c
 
 **3. Humedad del aire (DHT11)**
 
-http://cdtechnologia.net/1131-thickbox_default/sensor-de-temperatura-y-humedad-dth11.jpg
-
 **4. Velocidad del viento**
+Generador que entregue un voltaje inducido que se pueda amplificar y convertir a un formato digital.
 
 ![](http://2.bp.blogspot.com/-rpi2dNdEkxU/UMmZIa6vBiI/AAAAAAAAA1w/cUjZ4CmnUek/s1600/anemometro.jpg)
+
+https://cdn-shop.adafruit.com/1200x900/1085-03.jpg
 
 **5. Radiación solar** (GUVA-S12SD, ML8511, VEML6070, Si1145, UVM30A)
 
