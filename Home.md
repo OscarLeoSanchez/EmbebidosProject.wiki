@@ -7,4 +7,5 @@
 4. Velocidad del viento
 5. Radiación solar (GUVA-S12SD, ML8511, VEML6070, Si1145, UVM30A)
 6. Presión atmosférica (BMP180 or BPM280)
+7. CO2 (Mq2)
 
