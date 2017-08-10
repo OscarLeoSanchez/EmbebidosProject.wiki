@@ -22,6 +22,6 @@ Para realizar la medición de este parámetro se usara una celda de carga y un c
 
 **6. Presión atmosférica** (BMP180 or BPM280)
 
-**7. CO2 (Mq2)**
+**7. CO2 (MD62 (Mq2))**
 
 
