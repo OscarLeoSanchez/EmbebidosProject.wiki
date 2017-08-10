@@ -5,7 +5,7 @@
 
 1.** Temperatura del aire (DHT11)**
 
-http://cdtechnologia.net/1131-thickbox_default/sensor-de-temperatura-y-humedad-dth11.jpg
+![](http://cdtechnologia.net/1131-thickbox_default/sensor-de-temperatura-y-humedad-dth11.jpg)
 
 2.**Precipitaciones diarias y acumuladas**
 
@@ -22,6 +22,7 @@ http://cdtechnologia.net/1131-thickbox_default/sensor-de-temperatura-y-humedad-d
 
 **4. Velocidad del viento**
 
+![](http://2.bp.blogspot.com/-rpi2dNdEkxU/UMmZIa6vBiI/AAAAAAAAA1w/cUjZ4CmnUek/s1600/anemometro.jpg)
 
 **5. Radiación solar** (GUVA-S12SD, ML8511, VEML6070, Si1145, UVM30A)
 
