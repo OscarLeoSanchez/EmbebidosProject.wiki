@@ -7,7 +7,7 @@
 
 2.**Precipitaciones diarias y acumuladas**
 
-Para realizar la medición de este parámetro se usara una celda de carga y un conversor análogo digital especializado en pesas electrónicas(HX711). 
+Para realizar la medición de este parámetro se usara una celda de carga y un conversor análogo digital especializado en pesas electrónicas(HX711), que tiene una resolución de 24 bits y funciona por el protocolo serial . 
 
 ![](https://iotdk.intel.com/docs/master/upm/hx711.jpeg)
 
