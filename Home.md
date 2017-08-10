@@ -1,5 +1,5 @@
 
-#### Monitoreo climático 
+### Monitoreo climático 
 
 1. Temperatura del aire (DHT11)
 2. Precipitaciones diarias y acumuladas
